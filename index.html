@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Professional Developer Portfolio</title>
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="style.css">
+  <!-- FontAwesome for Premium Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+
+  <!-- Navigation Bar -->
+  <header>
+    <div class="nav-container">
+      <a href="#" class="logo" id="site-logo">Portfolio</a>
+      <nav>
+        <ul>
+          <li><a href="#about" class="active">About</a></li>
+          <li><a href="#academic">Education</a></li>
+          <li><a href="#skills">Skills</a></li>
+          <li><a href="#experience">Experience</a></li>
+          <li><a href="#projects">Projects</a></li>
+          <li><a href="#achievements">Achievements</a></li>
+          <li><a href="#goals">Goals</a></li>
+        </ul>
+      </nav>
+      <button class="edit-trigger-btn" id="open-editor-btn">
+        <i class="fa-solid fa-pen-to-square"></i> Edit Portfolio
+      </button>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="hero" class="hero">
+    <div class="hero-tag">Welcome to my space</div>
+    <h1 class="hero-name" id="hero-name">Loading Name...</h1>
+    <h2 class="hero-headline" id="hero-headline">Loading Headline...</h2>
+    <p class="hero-statement" id="hero-statement">Loading statement...</p>
+    <div class="hero-ctas">
+      <a href="#projects" class="btn btn-primary"><i class="fa-solid fa-code"></i> View Projects</a>
+      <a href="#contact" class="btn btn-secondary" id="hero-contact-btn"><i class="fa-solid fa-paper-plane"></i> Get In Touch</a>
+    </div>
+  </section>
+
+  <!-- About & Personal Info Section -->
+  <section id="about">
+    <h2 class="section-title">Personal Information & Contact</h2>
+    <div class="about-grid">
+      <div class="glass-card">
+        <h3 style="margin-bottom: 1rem; color: var(--accent-cyan);">About Me</h3>
+        <p id="about-summary" style="color: var(--text-secondary);">Loading summary...</p>
+      </div>
+      <div class="glass-card">
+        <h3 style="margin-bottom: 1.5rem; color: var(--accent-purple);">Connect With Me</h3>
+        <ul class="contact-card-list" id="contact-list">
+          <!-- Dynamically Populated -->
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Academic Background Section -->
+  <section id="academic">
+    <h2 class="section-title">Academic Background</h2>
+    <div class="glass-card">
+      <div class="timeline" id="education-timeline">
+        <!-- Dynamically Populated -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Technical Skills Section -->
+  <section id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="glass-card skills-grid" id="skills-container">
+      <!-- Dynamically Populated -->
+    </div>
+  </section>
+
+  <!-- Internships / Work Experience Section -->
+  <section id="experience">
+    <h2 class="section-title">Work Experience & Internships</h2>
+    <div class="glass-card">
+      <div class="timeline" id="experience-timeline">
+        <!-- Dynamically Populated -->
+      </div>
+    </div>
+  </section>
+
+  <!-- Projects Section -->
+  <section id="projects">
+    <h2 class="section-title">Featured Projects</h2>
+    <div class="projects-grid" id="projects-container">
+      <!-- Dynamically Populated -->
+    </div>
+  </section>
+
+  <!-- Achievements & Certifications Section -->
+  <section id="achievements">
+    <h2 class="section-title">Achievements & Certifications</h2>
+    <div class="glass-card">
+      <ul class="achievements-list" id="achievements-container">
+        <!-- Dynamically Populated -->
+      </ul>
+    </div>
+  </section>
+
+  <!-- Career Goals & Interests Section -->
+  <section id="goals">
+    <h2 class="section-title">Career Goals & Interests</h2>
+    <div class="about-grid">
+      <div class="glass-card">
+        <h3 style="margin-bottom: 1rem; color: var(--accent-cyan);"><i class="fa-solid fa-bullseye"></i> Vision & Goals</h3>
+        <div id="goals-content">
+          <!-- Dynamically Populated -->
+        </div>
+      </div>
+      <div class="glass-card">
+        <h3 style="margin-bottom: 1rem; color: var(--accent-purple);"><i class="fa-solid fa-heart"></i> Areas of Interest</h3>
+        <div class="coursework-tags" id="interests-container" style="margin-top: 0.5rem;">
+          <!-- Dynamically Populated -->
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact section for feedback/form -->
+  <section id="contact" style="padding-bottom: 8rem;">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="glass-card" style="max-width: 600px; margin: 0 auto;">
+      <form id="contact-form" onsubmit="event.preventDefault(); showToast('Message Sent Successfully!'); this.reset();">
+        <div class="form-group">
+          <label for="c-name">Name</label>
+          <input type="text" id="c-name" class="form-control" placeholder="Your Name" required>
+        </div>
+        <div class="form-group">
+          <label for="c-email">Email</label>
+          <input type="email" id="c-email" class="form-control" placeholder="your.email@example.com" required>
+        </div>
+        <div class="form-group">
+          <label for="c-msg">Message</label>
+          <textarea id="c-msg" class="form-control" placeholder="Write your message here..." required></textarea>
+        </div>
+        <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+          Send Message
+        </button>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <p>&copy; <span id="footer-year">2026</span> <span id="footer-name">Developer</span>. Built with passion & Antigravity.</p>
+  </footer>
+
+  <!-- Visual Editor Modal Sidebar -->
+  <div class="editor-modal" id="editor-modal">
+    <div class="editor-header">
+      <h3><i class="fa-solid fa-sliders"></i> Edit Portfolio Data</h3>
+      <button class="remove-btn" id="close-editor-btn" style="font-size: 1.25rem;">
+        <i class="fa-solid fa-xmark"></i>
+      </button>
+    </div>
+    <div class="editor-body" id="editor-form-container">
+      <!-- Edit fields generated dynamically by app.js -->
+    </div>
+    <div class="editor-footer">
+      <button class="btn btn-primary" id="save-data-btn" style="flex: 1; justify-content: center;">
+        <i class="fa-solid fa-floppy-disk"></i> Save & Apply
+      </button>
+      <button class="btn btn-secondary" id="export-data-btn" title="Download data configuration JSON">
+        <i class="fa-solid fa-download"></i> Export
+      </button>
+      <button class="btn btn-secondary" id="import-data-btn" title="Import data configuration JSON">
+        <i class="fa-solid fa-upload"></i> Import
+      </button>
+      <input type="file" id="import-file-input" accept=".json" style="display: none;">
+    </div>
+  </div>
+
+  <!-- Interactive Toast Notification -->
+  <div class="toast" id="toast-notification">Changes saved successfully!</div>
+
+  <!-- Application Logic -->
+  <script src="app.js"></script>
+</body>
+</html>
